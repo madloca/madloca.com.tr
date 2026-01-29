@@ -1,0 +1,78 @@
+﻿
+> madlocall@0.1.0 build
+> next build
+
+Ôû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+Ô£ô Compiled successfully in 6.5s
+  Running TypeScript ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/27) ...
+  Generating static pages using 11 workers (6/27) 
+  Generating static pages using 11 workers (13/27) 
+node.exe : The width(-1) and height(-1) of chart should be gre
+ater than 0,
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodej
+s/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The width(-1) a. 
+   ..greater than 0,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+       please check the style of container, or the props width
+(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use asp
+ect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0
+,
+       please check the style of container, or the props width
+(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use asp
+ect(undefined) to control the
+       height and width.
+The width(-1) and height(-1) of chart should be greater than 0
+,
+       please check the style of container, or the props width
+(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use asp
+ect(undefined) to control the
+       height and width.
+  Generating static pages using 11 workers (20/27) 
+Ô£ô Generating static pages using 11 workers (27/27) in 710.1ms
+  Finalizing page optimization ...
+
+Route (app)
+Ôöî Ôùï /
+Ôö£ Ôùï /_not-found
+Ôö£ Ôùï /about
+Ôö£ Ôùï /brief
+Ôö£ Ôùï /contact
+Ôö£ Ôùï /cookies
+Ôö£ Ôùï /insights
+Ôö£ ÔùÅ /insights/[slug]
+Ôöé Ôö£ /insights/full-funnel-marketing-strategy
+Ôöé Ôö£ /insights/web-performance-conversion
+Ôöé Ôö£ /insights/creative-testing-framework
+Ôöé Ôöö [+2 more paths]
+Ôö£ Ôùï /privacy
+Ôö£ Ôùï /services
+Ôö£ ÔùÅ /services/[slug]
+Ôöé Ôö£ /services/brand-identity
+Ôöé Ôö£ /services/web-design
+Ôöé Ôö£ /services/performance-marketing
+Ôöé Ôöö [+3 more paths]
+Ôö£ Ôùï /terms
+Ôö£ Ôùï /work
+Ôöö ÔùÅ /work/[slug]
+  Ôö£ /work/nimbus-saas
+  Ôö£ /work/luna-commerce
+  Ôöö /work/atlas-studio
+
+
+Ôùï  (Static)  prerendered as static content
+ÔùÅ  (SSG)     prerendered as static HTML (uses generateStaticParams)
+

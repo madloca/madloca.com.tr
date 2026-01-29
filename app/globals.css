@@ -1,0 +1,440 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================
+   MADLOCA BRAND DESIGN SYSTEM
+   ============================================ */
+
+@theme inline {
+  /* Shadcn/ui mappings */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+}
+
+:root {
+  /* Base radius */
+  --radius: 0.75rem;
+
+  /* Brand Colors - Light Mode */
+  --background: #FFFFFF;
+  --foreground: #0B1220;
+  --card: #FFFFFF;
+  --card-foreground: #0B1220;
+  --popover: #FFFFFF;
+  --popover-foreground: #0B1220;
+  --muted: #F7F7F9;
+  --muted-foreground: #6B7280;
+  --accent: #F7F7F9;
+  --accent-foreground: #0B1220;
+  --border: #E5E7EB;
+  --input: #E5E7EB;
+  --ring: #6D28D9;
+
+  /* Primary button (uses gradient, but we need fallback) */
+  --primary: #6D28D9;
+  --primary-foreground: #FFFFFF;
+
+  /* Secondary button */
+  --secondary: #F7F7F9;
+  --secondary-foreground: #0B1220;
+
+  /* Destructive */
+  --destructive: #EF4444;
+
+  /* Chart colors using brand palette */
+  --chart-1: #6D28D9;
+  --chart-2: #EC4899;
+  --chart-3: #F97316;
+  --chart-4: #06B6D4;
+  --chart-5: #22C55E;
+
+  /* Sidebar (keeping defaults) */
+  --sidebar: #FAFAFA;
+  --sidebar-foreground: #0B1220;
+  --sidebar-primary: #6D28D9;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F7F7F9;
+  --sidebar-accent-foreground: #0B1220;
+  --sidebar-border: #E5E7EB;
+  --sidebar-ring: #6D28D9;
+
+  /* ============================================
+     MADLOCA CUSTOM PROPERTIES
+     ============================================ */
+
+  /* Brand Gradient (Vibrant & Full Spectrum - Logo Based) */
+  /* Purple -> Pink -> Orange -> Cyan -> Green */
+  --gradient-brand: linear-gradient(135deg,
+      #6D28D9 0%,
+      #EC4899 25%,
+      #F97316 50%,
+      #06B6D4 75%,
+      #22C55E 100%);
+  --gradient-brand-hover: linear-gradient(135deg,
+      #7C3AED 0%,
+      #F472B6 25%,
+      #FB923C 50%,
+      #22D3EE 75%,
+      #4ADE80 100%);
+
+  /* Precise Split Gradients from Logo */
+  --gradient-mad: linear-gradient(90deg, #6D28D9 0%, #EC4899 100%);
+  --gradient-loca: linear-gradient(90deg, #06B6D4 0%, #22C55E 100%);
+  --gradient-accent: linear-gradient(90deg, #F97316 0%, #FACC15 100%);
+
+  /* Spacing (8pt system - Exact Blueprint) */
+  --space-hero: 112px;
+  --space-section: 96px;
+  --space-mobile-hero: 80px;
+  --space-mobile-section: 64px;
+
+  /* Container max width */
+  --container-max: 1240px;
+  --container-padding: 1.5rem;
+
+  /* Typography weights */
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Shadow tokens */
+  --shadow-card: 0 8px 24px rgba(11, 18, 32, 0.08);
+  --shadow-card-hover: 0 12px 32px rgba(11, 18, 32, 0.10);
+}
+
+.dark {
+  --background: #0B1220;
+  --foreground: #F7F7F9;
+  --card: #151D2E;
+  --card-foreground: #F7F7F9;
+  --popover: #151D2E;
+  --popover-foreground: #F7F7F9;
+  --muted: #1E293B;
+  --muted-foreground: #94A3B8;
+  --accent: #1E293B;
+  --accent-foreground: #F7F7F9;
+  --border: #334155;
+  --input: #334155;
+  --ring: #A78BFA;
+
+  --primary: #A78BFA;
+  --primary-foreground: #0B1220;
+  --secondary: #1E293B;
+  --secondary-foreground: #F7F7F9;
+
+  --destructive: #F87171;
+
+  /* Lightened chart colors for dark mode */
+  --chart-1: #A78BFA;
+  --chart-2: #F472B6;
+  --chart-3: #FB923C;
+  --chart-4: #22D3EE;
+  --chart-5: #4ADE80;
+
+  --sidebar: #151D2E;
+  --sidebar-foreground: #F7F7F9;
+  --sidebar-primary: #A78BFA;
+  --sidebar-primary-foreground: #0B1220;
+  --sidebar-accent: #1E293B;
+  --sidebar-accent-foreground: #F7F7F9;
+  --sidebar-border: #334155;
+  --sidebar-ring: #A78BFA;
+
+  /* Brand palette for dark mode */
+  --gradient-brand: linear-gradient(135deg, #A78BFA 0%, #4ADE80 100%);
+  --gradient-brand-hover: linear-gradient(135deg, #C4B5FD 0%, #86EFAC 100%);
+
+  /* Lightened wordmark for dark mode */
+  --color-mad: #A78BFA;
+  --color-mad-end: #F472B6;
+  --color-loca: #22D3EE;
+  --color-loca-end: #4ADE80;
+}
+
+/* ============================================
+   BASE STYLES
+   ============================================ */
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Focus visible styles */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+
+  /* Heading styles */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold tracking-tight text-foreground;
+  }
+
+  /* Selection styles */
+  ::selection {
+    background: var(--color-mad);
+    color: white;
+  }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+@layer utilities {
+
+  /* Container */
+  .container-page {
+    @apply mx-auto w-full px-6;
+    max-width: var(--container-max);
+  }
+
+  /* Gradient text - Ultimate Browser Compatibility Pass */
+  .text-gradient {
+    display: inline-block;
+    background-image: var(--gradient-brand) !important;
+    background-size: 100%;
+    background-repeat: repeat;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    color: transparent !important;
+    /* Prevent animation/transition conflicts */
+    transition: none !important;
+    /* Ensure layout stability */
+    vertical-align: top;
+    line-height: inherit;
+  }
+
+  /* Gradient background */
+  .bg-gradient-brand {
+    background: var(--gradient-brand);
+  }
+
+  .bg-gradient-brand-hover {
+    background: var(--gradient-brand-hover);
+  }
+
+  /* Section backgrounds */
+  .bg-section-alt {
+    @apply bg-muted;
+  }
+
+  /* Section padding */
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  /* Gradient border effect */
+  .gradient-border {
+    position: relative;
+    background: var(--background);
+    border-radius: var(--radius-2xl);
+  }
+
+  .gradient-border::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: var(--gradient-brand);
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  /* Gradient underline decoration */
+  .gradient-underline {
+    position: relative;
+    display: inline;
+  }
+
+  .gradient-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 3px;
+    background: var(--gradient-brand);
+    border-radius: 2px;
+  }
+
+  /* Card hover effect */
+  .card-hover {
+    @apply transition-all duration-300;
+  }
+
+  .card-hover:hover {
+    @apply -translate-y-1 shadow-lg;
+  }
+
+  /* Skip link for accessibility */
+  .skip-link {
+    @apply fixed left-4 top-4 z-[100] -translate-y-16 rounded-lg bg-background px-4 py-2 font-medium shadow-lg transition-transform focus:translate-y-0;
+  }
+}
+
+/* ============================================
+   REDUCED MOTION SUPPORT
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ============================================
+   SCROLLBAR STYLING
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--muted);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground);
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.5s ease-out forwards;
+}
+
+.animate-slide-down {
+  animation: slide-down 0.5s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.3s ease-out forwards;
+}
